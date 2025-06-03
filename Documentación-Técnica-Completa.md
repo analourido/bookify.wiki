@@ -167,7 +167,7 @@ src/
 
 ---
 
-## 🔎 Búsqueda de Clubs
+## Búsqueda de Clubs
 
 **Endpoint:**
 
@@ -230,7 +230,7 @@ Planificado:
 
 ---
 
-## Implementación Recomendada en el Frontend
+## Implementaciones en el Frontend
 
 * Selector de club en BookDetail para añadir libro al club (solo admins).
 * Visualización del libro del mes destacado en cada club.
